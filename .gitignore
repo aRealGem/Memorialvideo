@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Large media files — track with Git LFS or keep local only
+media/source/
+media/output/
