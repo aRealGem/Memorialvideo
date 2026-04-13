@@ -5,4 +5,16 @@ __pycache__/
 
 # Large media files — track with Git LFS or keep local only
 media/source/
-media/output/
+media/output/*
+!media/output/david/
+media/output/david/*
+!media/output/david/videos/
+media/output/david/videos/*
+!media/output/david/videos/david_memorial.mp4
+
+# Third-party tools (cloned repos, large models)
+tools/
+
+# Test artifacts
+.pytest_cache/
+.DS_Store
